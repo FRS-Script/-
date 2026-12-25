@@ -27,6 +27,7 @@ a:hover,a:active{background:#a3060f;box-shadow:0 0 26px #a3060f}
 <a href="https://youtube.com/@mr_horror2026" target="_blank" rel="noopener">حسابي في اليوتيوب</a>
 <a href="https://www.tiktok.com/@feras_fes" target="_blank" rel="noopener">حسابي في التيك توك</a>
 <a href="https://discord.gg/pvamUbCndd" target="_blank" rel="noopener">سيرفر الديسكورد</a>
+<a href="https://frs-script.github.io/Mr.-Horror-Mysteries/" target="_blank" rel="noopener">ألغاز مستر رعب</a>
 <p class="about">أقدم قصص رعب على أجزاء كثيرة… تابع كل جزء، إذا تجرأت.</p>
 </main>
 </body>
